@@ -28,3 +28,15 @@
 *.app
 
 site/
+
+# Qt build files
+Makefile
+.qmake.stash
+moc_*
+*.moc
+qrc_*
+ui_*
+build/
+refrigerator_puzzle_solver
+refrigerator_puzzle_solver_test
+*.pro.user

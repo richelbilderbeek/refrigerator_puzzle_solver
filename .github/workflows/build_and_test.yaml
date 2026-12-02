@@ -1,0 +1,27 @@
+name: Build and test
+
+on:
+  workflow_dispatch:
+  push:
+  pull_request:
+
+jobs:
+  build_and_test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - run: sudo apt-get update
+      - run: sudo apt-get install -y qt6-base-dev
+      - name: Build and run tests
+        run: |
+          mkdir build_test
+          cd build_test
+          qmake6 ../refrigerator_puzzle_solver_test.pro
+          make -j4
+          ./refrigerator_puzzle_solver_test
+      - name: Build program
+        run: |
+          mkdir build
+          cd build
+          qmake6 ../refrigerator_puzzle_solver.pro
+          make -j4

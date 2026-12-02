@@ -1,11 +1,12 @@
 [project]
 site_name = "Refrigerator Puzzle Solver"
-site_url = "https://richelbilderbeek.github.io/RefrigeratorPuzzleSolverVcl/"
-repo_url = "https://github.com/richelbilderbeek/RefrigeratorPuzzleSolverVcl"
-edit_uri = "blob/master/docs/"
+site_url = "https://richelbilderbeek.github.io/refrigerator_puzzle_solver/"
+repo_url = "https://github.com/richelbilderbeek/refrigerator_puzzle_solver"
+edit_uri = "blob/main/docs/"
 
 nav = [
   { "Start" = "README.md"},
+  { "Build" = "build.md"},
   { "Screenshots" = "screenshots.md"}
 ]
 
