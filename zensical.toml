@@ -4,6 +4,11 @@ site_url = "https://richelbilderbeek.github.io/refrigerator_puzzle_solver/"
 repo_url = "https://github.com/richelbilderbeek/refrigerator_puzzle_solver"
 edit_uri = "blob/main/docs/"
 
+# Count visitors per page with GoatCounter, see docs/javascripts/goatcounter.js
+extra_javascript = [
+  "javascripts/goatcounter.js",
+]
+
 nav = [
   { "Start" = "README.md"},
   { "Build" = "build.md"},
