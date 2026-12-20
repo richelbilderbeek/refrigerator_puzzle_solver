@@ -42,5 +42,4 @@ Version|Year|Description
 
 ## Links
 
-- [Source code](https://github.com/richelbilderbeek/refrigerator_puzzle_solver)
 - [Richèl Bilderbeek's tools](https://richelbilderbeek.github.io/tools/)
